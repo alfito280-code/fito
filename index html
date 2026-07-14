@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Story ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= LOADING ================= -->
+
+<div id="loader">
+
+    <div class="heart-loader">❤</div>
+
+    <h2>Loading Our Story...</h2>
+
+</div>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+<nav>
+
+<div class="logo">
+
+❤ Our Story
+
+</div>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#story">Story</a></li>
+
+<li><a href="#gallery">Gallery</a></li>
+
+<li><a href="#video">Video</a></li>
+
+<li><a href="#letter">Letter</a></li>
+
+<li><a href="#counter">Together</a></li>
+
+</ul>
+
+<div class="menu">
+
+<i class="fa-solid fa-bars"></i>
+
+</div>
+
+</nav>
+
+</header>
+
+<!-- ================= HOME ================= -->
+
+<section id="home" class="hero">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<h1>
+
+ALFITO
+
+<br>
+
+<span>&</span>
+
+<br>
+
+GEORCELLY
+
+</h1>
+
+<p>
+
+Every love story is beautiful,
+
+but ours is my favorite.
+
+</p>
+
+<a href="#story" class="btn">
+
+Enter Our Story
+
+</a>
+
+</div>
+
+</section>
+
+<!-- ================= STORY ================= -->
+
+<section id="story">
+
+<div class="container">
+
+<h2>
+
+Our Story
+
+</h2>
+
+<p>
+
+Selamat datang di website kecil kami.
+
+Website ini dibuat sebagai tempat menyimpan semua kenangan indah yang pernah kami lalui bersama.
+
+Semoga suatu hari nanti kami membuka website ini kembali dan tersenyum mengingat semua perjalanan yang pernah kami lewati.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= TIMELINE ================= -->
+
+<section id="timeline">
+
+<h2>
+
+Our Journey
+
+</h2>
+
+<div class="timeline">
+
+<div class="box">
+
+<h3>
+
+❤️ First Meet
+
+</h3>
+
+<p>
+
+Pertama kali saling mengenal.
+
+</p>
+
+</div>
+
+<div class="box">
+
+<h3>
+
+💬 First Chat
+
+</h3>
+
+<p>
+
+Awal semua cerita dimulai.
+
+</p>
+
+</div>
+
+<div class="box">
+
+<h3>
+
+☕
+
+First Date
+
+</h3>
+
+<p>
+
+Hari yang tidak akan terlupakan.
+
+</p>
+
+</div>
+
+<div class="box">
+
+<h3>
+
+💍 Together
+
+</h3>
+
+<p>
+
+Menjadi pasangan.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= GALLERY ================= -->
+
+<section id="gallery">
+
+<h2>
+
+Gallery
+
+</h2>
+
+<div class="gallery">
+
+<img src="assets/images/1.jpg">
+
+<img src="assets/images/2.jpg">
+
+<img src="assets/images/3.jpg">
+
+<img src="assets/images/4.jpg">
+
+<img src="assets/images/5.jpg">
+
+<img src="assets/images/6.jpg">
+
+</div>
+
+</section>
+
+<!-- ================= VIDEO ================= -->
+
+<section id="video">
+
+<h2>
+
+Memories
+
+</h2>
+
+<video controls>
+
+<source src="assets/videos/video.mp4">
+
+</video>
+
+</section>
+
+<!-- ================= LETTER ================= -->
+
+<section id="letter">
+
+<h2>
+
+Letter For You
+
+</h2>
+
+<div class="letter-box">
+
+<p id="typing">
+
+Terima kasih sudah menjadi bagian terindah dalam hidupku.
+
+Semoga kita terus bersama sampai kapan pun.
+
+❤
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= COUNTER ================= -->
+
+<section id="counter">
+
+<h2>
+
+Together Since
+
+</h2>
+
+<div class="love-counter">
+
+<div>
+
+<span id="days">0</span>
+
+<p>Days</p>
+
+</div>
+
+<div>
+
+<span id="hours">0</span>
+
+<p>Hours</p>
+
+</div>
+
+<div>
+
+<span id="minutes">0</span>
+
+<p>Minutes</p>
+
+</div>
+
+<div>
+
+<span id="seconds">0</span>
+
+<p>Seconds</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= MUSIC ================= -->
+
+<audio id="music" loop>
+
+<source src="assets/music/song.mp3">
+
+</audio>
+
+<button id="musicBtn">
+
+<i class="fa-solid fa-music"></i>
+
+</button>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<p>
+
+Made with ❤ by Alfito
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
